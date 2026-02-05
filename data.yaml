@@ -1,0 +1,8 @@
+# data.yaml
+path: dataset         # Root folder of your dataset
+train: C:\Users\HP\Desktop\Yolo_ObjectDetection_Training\Yolo_ObjectDetection_Training\dataset\train  # Path to training images
+val:  C:\Users\HP\Desktop\Yolo_ObjectDetection_Training\Yolo_ObjectDetection_Training\dataset\val  # Path to validation images
+test: C:\Users\HP\Desktop\Yolo_ObjectDetection_Training\Yolo_ObjectDetection_Training\dataset\test   # Path to test images
+
+names:
+ 0: mask  # Class name for label 0
